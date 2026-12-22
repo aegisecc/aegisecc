@@ -1,6 +1,8 @@
 # Hi, I'm Rafaiel 👋
 
-Software engineering student focused on **cybersecurity**: offensive security, applied cryptography, and digital forensics. I like building tools that either break things or make them harder to break.
+Associate Cyber Security Officer at **BEDE** in Kuwait, where I run the security function end to end. BSc (Hons) Computer Science (Cyber Security), APU & De Montfort University. I work on offensive security, application security and applied cryptography, and I like building tools that either break things or make them harder to break.
+
+[![Portfolio](https://img.shields.io/badge/portfolio-aegisecc.github.io-3ecf8e)](https://aegisecc.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafaiel_Basem-0a66c2)](https://www.linkedin.com/in/rafaielbasem)
 
 ### 🔐 Featured work
 | Project | What it is |
@@ -19,4 +21,4 @@ Software engineering student focused on **cybersecurity**: offensive security, a
 **Stack:** Flask · Node.js · React · Firebase · MySQL · Android
 
 ### 📫 Contact
-Open an issue on any repo or reach out via my GitHub profile.
+Reach me on [LinkedIn](https://www.linkedin.com/in/rafaielbasem), or see [aegisecc.github.io](https://aegisecc.github.io) for my full background.
