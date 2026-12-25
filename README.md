@@ -16,9 +16,9 @@ Associate Cyber Security Officer at **BEDE** in Kuwait, where I run the security
 | [**Astro**](https://github.com/aegisecc/Astro) | Gamified productivity hub with tasks, habit streaks, a Pomodoro timer, and XP leaderboards. Firebase-backed. |
 
 ### 🧰 Tools & tech
-**Security:** Kali Linux · Burp Suite · Semgrep · mitmproxy · threat modelling
-**Languages:** Python · Java · JavaScript/TypeScript · PHP · Kotlin
-**Stack:** Flask · Node.js · React · Firebase · MySQL · Android
+- **Security:** Kali Linux · Burp Suite · Semgrep · mitmproxy · threat modelling
+- **Languages:** Python · Java · JavaScript/TypeScript · PHP · Kotlin
+- **Stack:** Flask · Node.js · React · Firebase · MySQL · Android
 
 ### 📫 Contact
 Reach me on [LinkedIn](https://www.linkedin.com/in/rafaielbasem), or see [aegisecc.github.io](https://aegisecc.github.io) for my full background.
